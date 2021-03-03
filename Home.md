@@ -15,3 +15,6 @@ Dentro da área de TI, tenho grande interesse pelo ramo de desenvolvimento de so
 Ricardo - Prazer, sou o Ricardo!
 Tenho 19 anos e estou no 3º semestre de Sistemas de Informação na Universidade Presbiteriana Mackenzie.
 Sou bastante comunicativo e tenho uma facilidade em trabalhar com pessoas. Me considero uma pessoa focada em meus interesses e as vezes me cobro um pouco demais. Gosto de trabalhar sobre pressão e desafio, sinto que desta maneira eu aprendo melhor. Dentro da area de TI, me apaixonei por programar, desenvolver softwares e a área de segurança da informação. 
+
+Guilherme - Sou Guilherme Moreira, tenho 21 anos e estou no no 3º semestre do curso de Sistemas De Informação na Universidade Presbiteriana Mackenzie.
+Atualmente estou começando um estágio na área de Tech na Tivit, gosto muito de trabalhos em grupo principalmente pela dinâmica de compartilhar conhecimentos e assim todos evoluirem em conjunto. O assunto tecnologia é algo que me desperta muito interesse desde sempre e me considero uma pessoa muito adaptável e aplicada. 
