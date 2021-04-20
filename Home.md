@@ -5,7 +5,7 @@ Nosso projeto consiste no desenvolvimento de um aplicativo que conecta profissio
 
 ### Os integrantes do grupo são:
 
-**Claudio** - Sou Claudio Marcio de Oliveira Filho, tenho 19 anos e atualmente trabalho na área de suporte de TI nivel 1. Sou um pessoas interessada por tecnologia e seus braços existentes, dessa forma me identifiquei com o curso que eu estou cursando atualmente e pretendo fazer carreira na área, pois é uma área que sempre está evoluindo, é aberta a inovações e é o futuro.
+![Claudio](https://user-images.githubusercontent.com/59858237/115477742-fcdb1e00-a21a-11eb-8853-3bf491b13ba6.jpeg) **Claudio** - Sou Claudio Marcio de Oliveira Filho, tenho 19 anos e atualmente trabalho na área de suporte de TI nivel 1. Sou um pessoas interessada por tecnologia e seus braços existentes, dessa forma me identifiquei com o curso que eu estou cursando atualmente e pretendo fazer carreira na área, pois é uma área que sempre está evoluindo, é aberta a inovações e é o futuro.
 
 **William** - Prazer, sou o William! 
 Tenho 19 anos e atualmente estou no 3º semestre do curso de Sistemas de Informação na Universidade Presbiteriana Mackenzie. 
