@@ -1,1 +1,1 @@
-![Diagrama de Estado](https://user-images.githubusercontent.com/59858237/112660340-1a8fb000-8e34-11eb-8543-f7ea9d804959.png)
+![Diagrama de Estado](https://user-images.githubusercontent.com/59858237/115425470-08582600-a1d6-11eb-9bac-a480e9adb791.png)
