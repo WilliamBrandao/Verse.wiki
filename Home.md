@@ -20,4 +20,5 @@ Sou bastante comunicativo e tenho uma facilidade em trabalhar com pessoas. Me co
 Atualmente estou começando um estágio na área de Tech na Tivit, gosto muito de trabalhos em grupo principalmente pela dinâmica de compartilhar conhecimentos e assim todos evoluirem em conjunto. O assunto tecnologia é algo que me desperta muito interesse desde sempre e me considero uma pessoa muito adaptável e aplicada. 
 
 #Power Point Introdutivo
+[PowerPoint](https://github.com/WilliamBrandao/Verse/files/6348275/Verse.pdf)
  
