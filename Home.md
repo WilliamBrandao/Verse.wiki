@@ -18,3 +18,6 @@ Sou bastante comunicativo e tenho uma facilidade em trabalhar com pessoas. Me co
 
 **Guilherme** - Sou Guilherme Moreira, tenho 21 anos e estou no no 3º semestre do curso de Sistemas De Informação na Universidade Presbiteriana Mackenzie.
 Atualmente estou começando um estágio na área de Tech na Tivit, gosto muito de trabalhos em grupo principalmente pela dinâmica de compartilhar conhecimentos e assim todos evoluirem em conjunto. O assunto tecnologia é algo que me desperta muito interesse desde sempre e me considero uma pessoa muito adaptável e aplicada. 
+
+#Power Point Introdutivo
+ 
